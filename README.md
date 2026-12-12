@@ -22,6 +22,10 @@ water, with the glass panes letting the scene through.
 
 ![A Gentle Shell Desktop session using Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
+The animated background, 12 seconds of it (10 fps, 900 px, 96 colors, 2.7 MB):
+
+![The Deep-Dreams(Pacoaldev) animated background](assets/preview.gif)
+
 The scene itself, in a 1280 x 800 window at four moments (t = 2, 8, 20 and 45 s):
 
 ![The Deep-Dreams(Pacoaldev) animated background at four moments](assets/preview.png)
@@ -76,6 +80,7 @@ themes/deep-dreams-pacoaldev/
   deep-dreams-pacoaldev.js            the scene: pure drawing, no I/O, no dependencies
   CONFIGURATION.md                    the knobs in `background`
 assets/gentle-shell.png                a real session using the theme
+assets/preview.gif                    12 s of the animated background
 assets/preview.png                    the scene at four moments
 README.es.md                          Spanish version of this file
 ```

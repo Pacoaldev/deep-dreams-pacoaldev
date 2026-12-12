@@ -22,6 +22,10 @@ sobre el agua, con los paneles de cristal dejando pasar la escena.
 
 ![Una sesión de Gentle Shell Desktop usando Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
+El fondo animado, 12 segundos (10 fps, 900 px, 96 colores, 2,7 MB):
+
+![El fondo animado Deep-Dreams(Pacoaldev)](assets/preview.gif)
+
 La escena en sí, en una ventana de 1280 x 800 en cuatro momentos (t = 2, 8, 20 y 45 s):
 
 ![El fondo animado Deep-Dreams(Pacoaldev) en cuatro momentos](assets/preview.png)
@@ -76,6 +80,7 @@ themes/deep-dreams-pacoaldev/
   deep-dreams-pacoaldev.js            la escena: dibujo puro, sin I/O ni dependencias
   CONFIGURATION.md                    los ajustes de `background`
 assets/gentle-shell.png               una sesión real con el tema
+assets/preview.gif                    12 s del fondo animado
 assets/preview.png                    la escena en cuatro momentos
 ```
 
