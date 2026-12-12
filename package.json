@@ -1,0 +1,21 @@
+{
+  "name": "deep-dreams-pacoaldev",
+  "version": "1.0.0",
+  "description": "An underwater animated theme for Gentle Shell Desktop: depth gradient, caustics, volumetric rays and a bubble jet behind a graphite and cyan interface.",
+  "keywords": [
+    "gentle-shell",
+    "gentle-shell-theme",
+    "theme",
+    "animated-theme"
+  ],
+  "author": "Paco Lopez Alarte (Pacoaldev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pacoaldev/deep-dreams-pacoaldev.git"
+  },
+  "files": [
+    "themes",
+    "assets"
+  ]
+}
