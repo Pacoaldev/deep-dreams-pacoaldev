@@ -15,7 +15,12 @@ behind the interface, with a cool near-neutral UI on top.
 
 ## Screenshots
 
-A 1280 x 800 window at four moments of the scene (t = 2, 8, 20 and 45 s):
+A real Gentle Shell Desktop session using the theme: sidebar, editor and composer over the
+water, with the glass panes letting the scene through.
+
+![A Gentle Shell Desktop session using Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
+
+The scene itself, in a 1280 x 800 window at four moments (t = 2, 8, 20 and 45 s):
 
 ![The Deep-Dreams(Pacoaldev) animated background at four moments](assets/preview.png)
 
@@ -68,6 +73,7 @@ themes/deep-dreams-pacoaldev/
   deep-dreams-pacoaldev.json          theme source, names the scene file
   deep-dreams-pacoaldev.js            the scene: pure drawing, no I/O, no dependencies
   CONFIGURATION.md                    the knobs in `background`
+assets/gentle-shell.png               a real session using the theme
 assets/preview.png                    the scene at four moments
 ```
 
