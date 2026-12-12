@@ -22,7 +22,7 @@ water, with the glass panes letting the scene through.
 
 ![A Gentle Shell Desktop session using Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
-The animated background, 17 seconds of it (1920 x 1080, 25 fps, 11.3 MB):
+The animated background, 17 seconds of it (1280 px, 12 fps, 2.8 MB):
 
 ![The Deep-Dreams(Pacoaldev) animated background](assets/preview.gif)
 

@@ -22,7 +22,7 @@ sobre el agua, con los paneles de cristal dejando pasar la escena.
 
 ![Una sesión de Gentle Shell Desktop usando Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
-El fondo animado, 17 segundos (1920 x 1080, 25 fps, 11,3 MB):
+El fondo animado, 17 segundos (1280 px, 12 fps, 2,8 MB):
 
 ![El fondo animado Deep-Dreams(Pacoaldev)](assets/preview.gif)
 
