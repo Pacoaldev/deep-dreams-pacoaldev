@@ -22,7 +22,7 @@ sobre el agua, con los paneles de cristal dejando pasar la escena.
 
 ![Una sesión de Gentle Shell Desktop usando Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
-El fondo animado, 12 segundos (10 fps, 900 px, 96 colores, 2,7 MB):
+El fondo animado, 12 segundos (1280 px, 12 fps, 2,1 MB):
 
 ![El fondo animado Deep-Dreams(Pacoaldev)](assets/preview.gif)
 
@@ -90,6 +90,23 @@ Solo Gentle Shell Desktop (GPUI). El JSON lleva un bloque `background`, que el e
 temas de Pi rechaza, así que no pongas estos archivos en la carpeta de temas de Pi. La escena
 no tiene dependencias, ni acceso a red, ni acceso a archivos: es código de dibujo plano que
 ejecuta el runtime de escenas de la app.
+
+## Regenerar el GIF de la vista previa
+
+La vista previa se graba del escritorio con el capturador de frames por GPU de FFmpeg y se
+codifica con [gifski](https://gif.ski), no con el GIF propio de FFmpeg: el dithering temporal
+de gifski mantiene el degradado del agua sin la rejilla del dither ordenado, con una fracción
+del tamaño. Con Gentle Shell a pantalla completa y una sesión vacía:
+
+```bash
+ffmpeg -f lavfi -i "ddagrab=framerate=30:output_fmt=bgra:draw_mouse=0" \
+  -vf "hwdownload,format=bgra" -t 12 -c:v libx264 -crf 16 -preset ultrafast clean.mp4
+mkdir frames && ffmpeg -i clean.mp4 -vf "fps=12,scale=1280:-1:flags=lanczos" frames/f_%04d.png
+gifski -o assets/preview.gif --fps 12 --width 1280 --quality 75 frames/*.png
+```
+
+`gdigrab` con el título de una ventana devuelve frames negros en una ventana compuesta por
+GPU como la de Gentle Shell, así que la captura tiene que ir por `ddagrab`.
 
 ## Licencia
 

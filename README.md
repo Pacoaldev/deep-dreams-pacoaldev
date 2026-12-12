@@ -22,7 +22,7 @@ water, with the glass panes letting the scene through.
 
 ![A Gentle Shell Desktop session using Deep-Dreams(Pacoaldev)](assets/gentle-shell.png)
 
-The animated background, 12 seconds of it (10 fps, 900 px, 96 colors, 2.7 MB):
+The animated background, 12 seconds of it (1280 px, 12 fps, 2.1 MB):
 
 ![The Deep-Dreams(Pacoaldev) animated background](assets/preview.gif)
 
@@ -91,6 +91,23 @@ Gentle Shell Desktop (GPUI) only. The JSON carries a `background` block, which P
 schema rejects, so do not drop these files into Pi's own themes folder. The scene has no
 dependencies, no network access and no file access: it is plain drawing code run by the
 app's scene runtime.
+
+## Regenerating the GIF preview
+
+The preview is recorded from the desktop with FFmpeg's GPU frame grabber, then encoded with
+[gifski](https://gif.ski) rather than FFmpeg's own GIF path: gifski's temporal dithering
+keeps the smooth water gradient free of the ordered-dither grid, at a fraction of the size.
+Leave Gentle Shell fullscreen on an empty session and record:
+
+```bash
+ffmpeg -f lavfi -i "ddagrab=framerate=30:output_fmt=bgra:draw_mouse=0" \
+  -vf "hwdownload,format=bgra" -t 12 -c:v libx264 -crf 16 -preset ultrafast clean.mp4
+mkdir frames && ffmpeg -i clean.mp4 -vf "fps=12,scale=1280:-1:flags=lanczos" frames/f_%04d.png
+gifski -o assets/preview.gif --fps 12 --width 1280 --quality 75 frames/*.png
+```
+
+`gdigrab` with a window title returns black frames on a GPU-composited window such as
+Gentle Shell's, so the capture has to go through `ddagrab`.
 
 ## License
 
