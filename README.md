@@ -1,5 +1,7 @@
 # Deep-Dreams(Pacoaldev)
 
+*[Spanish](README.es.md)*
+
 An underwater animated theme for **Gentle Shell Desktop** (GPUI): a deep-water light study
 behind the interface, with a cool near-neutral UI on top.
 
@@ -73,8 +75,9 @@ themes/deep-dreams-pacoaldev/
   deep-dreams-pacoaldev.json          theme source, names the scene file
   deep-dreams-pacoaldev.js            the scene: pure drawing, no I/O, no dependencies
   CONFIGURATION.md                    the knobs in `background`
-assets/gentle-shell.png               a real session using the theme
+assets/gentle-shell.png                a real session using the theme
 assets/preview.png                    the scene at four moments
+README.es.md                          Spanish version of this file
 ```
 
 ## Compatibility
